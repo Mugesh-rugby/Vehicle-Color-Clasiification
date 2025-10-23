@@ -31,17 +31,13 @@ The dataset used is the [VCoR (Vehicle Color Recognition) Dataset](https://www.k
  
 
 ---
-📊 Workflow
+## 📊 Workflow
 
-🖼 Input Images → Resize to 224x224
-
-🎨 Convert to HSV → Hue, Saturation, Value color space
-
-📊 Compute Histogram → 3D HSV histogram → Flatten
-
-🏋️ Random Forest Classifier → Train & predict
-
-🎯 Output → Predicted vehicle color
+* 🖼 **Input Images** → Resize to 224x224  
+* 🎨 **Convert to HSV** → Hue, Saturation, Value color space  
+* 📊 **Compute Histogram** → 3D HSV histogram → Flatten  
+* 🏋️ **Random Forest Classifier** → Train & predict  
+* 🎯 **Output** → Predicted vehicle color
 
 
 ## ⚙️ Installation & Setup
@@ -52,7 +48,8 @@ The dataset used is the [VCoR (Vehicle Color Recognition) Dataset](https://www.k
 git clone https://github.com/Mugesh-rugby/vehicle-color-classification.git
 cd vehicle-color-classification
 
-📜 License
 
-This project is licensed under the MIT License.
+## 📜 License
+
+This project is licensed under the **MIT License**.  
 You are free to use, modify, and distribute it with attribution.
